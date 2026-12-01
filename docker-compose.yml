@@ -1,0 +1,19 @@
+﻿version: '3.8'
+
+services:
+  db:
+    image: postgres:15-alpine
+    container_name: repolens-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: repolens
+      POSTGRES_PASSWORD: repolens_dev_password
+      POSTGRES_DB: repolens_db
+    ports:
+      - "5434:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./docker/db-init:/docker-entrypoint-initdb.d
+
+volumes:
+  postgres_data:

@@ -1,0 +1,44 @@
+﻿# ---- Web framework ----
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+
+# ---- Data validation ----
+pydantic==2.10.4
+pydantic-settings==2.7.1
+
+# ---- Database ----
+sqlalchemy==2.0.36
+psycopg[binary]==3.2.3
+alembic==1.14.0
+
+# ---- Background jobs ----
+celery==5.4.0
+redis==5.2.1
+
+# ---- Git operations ----
+GitPython==3.1.44
+
+# ---- Parsing (AST analysis) ----
+tree-sitter==0.23.2
+tree-sitter-python==0.23.4
+tree-sitter-javascript==0.23.1
+tree-sitter-typescript==0.23.2
+tree-sitter-java==0.23.5
+
+# ---- HTTP / security ----
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-multipart==0.0.20
+httpx==0.28.1
+
+# ---- Reporting ----
+jinja2==3.1.5
+
+# ---- Testing ----
+pytest==8.3.4
+pytest-asyncio==0.25.0
+pytest-cov==6.0.0
+
+# ---- Dev tooling ----
+ruff==0.8.4
+mypy==1.13.0
