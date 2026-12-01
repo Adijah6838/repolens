@@ -42,3 +42,7 @@ pytest-cov==6.0.0
 # ---- Dev tooling ----
 ruff==0.8.4
 mypy==1.13.0
+
+slowapi==0.1.9
+
+email-validator==2.2.0
